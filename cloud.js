@@ -78,3 +78,11 @@ document.addEventListener('click',e=>{if(!$('accountWrap').contains(e.target))to
 document.addEventListener('keydown',e=>{if(e.key==='Escape')toggleAccount(false)});
 
 $('addUnit').addEventListener('change',()=>{const kg=$('addUnit').value==='kg';$('addAmount').value='1';$('addAmount').min=kg?'0.001':'1';$('addAmount').max=kg?'100':'100';$('addAmount').step=kg?'0.001':'1';$('addAmountLabel').firstChild.textContent=kg?'Hvor mange kg?':'Hvor mange ruller?'});
+
+$('shareApp').addEventListener('click',async()=>{
+ const url=window.location.origin+window.location.pathname;
+ $('shareStatus').textContent='';
+ if(navigator.share){try{await navigator.share({title:'Spole – Filamentlager',text:'Åpne Spole her:',url});toggleAccount(false);return}catch(e){if(e.name==='AbortError')return}}
+ try{await navigator.clipboard.writeText(url);$('shareStatus').textContent='Lenken er kopiert! Lim den inn i en melding.'}
+ catch(e){$('shareStatus').textContent='Kopier denne adressen: '+url}
+});
