@@ -29,3 +29,6 @@ Appen inneholder et webmanifest og kan tilbys som installérbar web-app av nettl
 
 ## Teknologi
 Ren HTML, CSS og JavaScript. Ingen eksterne avhengigheter.
+
+## Strekkodeskanning
+Trykk **Skann strekkode** og gi kamera-tilgang. Nettlesere med innebygd `BarcodeDetector` kan skanne EAN, UPC og flere andre koder. Ellers kan koden skrives inn manuelt. En kjent strekkode åpner et vindu som spør hvor mange spoler som skal legges til; en ukjent strekkode åpner registreringsskjemaet. Hver ny spole lagres separat. Strekkoder identifiserer kun spoler som allerede er registrert i ditt lokale lager, og henter **ikke** automatisk produktinformasjon fra internett. Kamera krever HTTPS eller localhost.
