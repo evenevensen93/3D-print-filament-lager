@@ -21,3 +21,5 @@ main{padding-top:24px}.section{margin:24px 0 12px}.section h2{font-size:21px}.pa
 .existing-stock{background:#25354a;border:1px solid #526987;color:#e2edff!important;padding:12px;border-radius:10px;font-weight:750}#foundProduct>p{margin:10px 0}#foundProduct h3{margin:8px 0}#productDialog label{margin:11px 0}
 
 .share-button{display:block;width:100%;text-align:left;background:#2a3651;border-color:#536484;font-weight:700;margin-bottom:9px}.share-status{color:#b6e3cc;font-size:12px;overflow-wrap:anywhere;margin:6px 0 12px}.share-status:empty{display:none}
+
+.account-identity{display:flex;align-items:center;justify-content:space-between;gap:9px;margin:7px 0 12px}.account-identity .account-email{min-width:0;flex:1;margin:0;font-size:12px;overflow-wrap:anywhere}.account-identity .logout-button{width:auto;flex-shrink:0;padding:8px 10px;font-size:11px;text-align:center}.account-menu{width:min(330px,calc(100vw - 35px))}
